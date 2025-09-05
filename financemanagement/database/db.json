@@ -1,0 +1,98 @@
+{
+  "users": [
+    {
+      "id": "dcfc",
+      "name": "Begonia",
+      "contact": "9087654321",
+      "income": "10000",
+      "idProof": "www.drive.google.com",
+      "addressProof": "www.drive.google.com",
+      "incomeCert": "www.drive.google.com",
+      "role": "customer",
+      "status": "card_selected",
+      "selectedCard": {
+        "id": 2,
+        "name": "Gold",
+        "fee": 1000,
+        "limit": 10000
+      }
+    },
+    {
+      "id": "3c1b",
+      "name": "Begonia",
+      "contact": "9087654321",
+      "income": "10000",
+      "idProof": "/document/adhar.pdf",
+      "addressProof": "/document/adhar.pdf",
+      "incomeCert": "/document/adhar.pdf",
+      "role": "customer",
+      "status": "pending"
+    },
+    {
+      "id": "9a89",
+      "name": "kavya",
+      "contact": "9087654321",
+      "income": "10000",
+      "idProof": "www.drive.google.com",
+      "addressProof": "www.drive.google.com",
+      "incomeCert": "www.drive.google.com",
+      "role": "customer",
+      "status": "approved"
+    }
+  ],
+  "cards": [
+    {
+      "id": 1,
+      "name": "Silver",
+      "fee": 500,
+      "limit": 5000
+    },
+    {
+      "id": 2,
+      "name": "Gold",
+      "fee": 1000,
+      "limit": 10000
+    },
+    {
+      "id": 3,
+      "name": "Platinum",
+      "fee": 2000,
+      "limit": 20000
+    }
+  ],
+  "payments": [
+    {
+      "id": "7591",
+      "userId": "46d8",
+      "amount": 500
+    },
+    {
+      "id": "3d32",
+      "userId": "47f7",
+      "amount": 500,
+      "method": "NetBanking",
+      "upiId": null
+    },
+    {
+      "id": "7d2d",
+      "userId": "d339",
+      "amount": 1000,
+      "method": "Card",
+      "upiId": null
+    },
+    {
+      "id": "09b7",
+      "userId": "1cba",
+      "amount": 2000,
+      "method": "NetBanking",
+      "upiId": null
+    },
+    {
+      "id": "3a8d",
+      "userId": "b8f5",
+      "amount": 1000,
+      "method": "UPI",
+      "upiId": "345678"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+/* CSRRegistration.css */
+
+/* Container spacing */
+.container {
+    max-width: 500px;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+  
+  /* Card styling */
+  .card {
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+    background-color: #f8f9fa;
+  }
+  
+  /* Heading */
+  h2 {
+    font-weight: 600;
+    color: #0d6efd;
+    margin-bottom: 1.5rem;
+  }
+  
+  /* Input field */
+  .form-control {
+    font-size: 1rem;
+    padding: 0.75rem;
+    border-radius: 6px;
+  }
+  
+  /* Button */
+  .btn {
+    font-weight: 500;
+    padding: 0.6rem;
+    font-size: 1rem;
+  }
+  

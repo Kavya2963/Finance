@@ -1,0 +1,47 @@
+/* CardSelection.css */
+
+/* Container spacing */
+.container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+  
+  /* Heading style */
+  h2 {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+  
+  /* Card layout */
+  .card {
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+  }
+  
+  /* Card title */
+  .card-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #0d6efd;
+    margin-bottom: 0.75rem;
+  }
+  
+  /* Card text */
+  .card-text {
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  /* Button styling */
+  .btn {
+    width: 100%;
+    font-weight: 500;
+    padding: 0.5rem 0;
+  }
+  

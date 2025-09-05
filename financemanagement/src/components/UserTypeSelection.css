@@ -1,0 +1,33 @@
+/* UserTypeSelection.css */
+
+/* Container spacing */
+.container {
+    max-width: 600px;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+  
+  /* Title styling */
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  p {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+  }
+  
+  /* Card styling */
+  .card {
+    border-radius: 8px;
+    background-color: #f8f9fa;
+  }
+  
+  /* Button layout */
+  .btn {
+    padding: 0.75rem;
+    font-size: 1rem;
+    font-weight: 500;
+  }
+  
